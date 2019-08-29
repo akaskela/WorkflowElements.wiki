@@ -2,4 +2,4 @@ Workflow Elements is a free solution for Dynamics 365 that gives you the tools t
 
 ## Available Activities
 ### CDS and Dynamics 365 CE
-[Assign - Get Owner by Query](https://github.com/akaskela/WorkflowElements/wiki/Assign-%E2%80%93-Get-Owner-by-Query)
+[Assign - Get Owner by Query](https://github.com/akaskela/WorkflowElements/wiki/Assign---Get-Owner-by-Query)
