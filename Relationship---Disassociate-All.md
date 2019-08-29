@@ -14,24 +14,6 @@ This activity allows you to disassociate multiple records on a Many to Many rela
 <td width="40%">The name of the N:N relationship, from the customizations area.</td>
 <td width="15%">{null}</td>
 </tr>
-<tr>
-<td width="30%">Pick a System View to Use</td>
-<td width="15%">Saved Query record</td>
-<td width="40%">A CRM view which was created as a system view. These are typically included with CRM out of the box or in other solutions.</td>
-<td width="15%">{null}</td>
-</tr>
-<tr>
-<td width="30%">or pick a Personal View to Use</td>
-<td width="15%">User Query record</td>
-<td width="40%">A CRM view which was created as a personal view.</td>
-<td width="15%">{null}</td>
-</tr>
-<tr>
-<td width="30%">or enter FetchXML to Use</td>
-<td width="15%">Text</td>
-<td width="40%">A CRM query represented by FetchXML. If you copy and paste it from CRM, make sure to remove all the line breaks before you paste it in or CRM may cut off the text and the query won't be valid.</td>
-<td width="15%">{null}</td>
-</tr>
 </tbody>
 </table>
 <h2>Output Parameters</h2>
