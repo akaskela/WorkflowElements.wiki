@@ -18,6 +18,9 @@ Workflow Elements is a free solution for Dynamics 365 that gives you the tools t
 * [Query – Run Workflow on Results](https://github.com/akaskela/WorkflowElements/wiki/Query-Run-Workflow-on-Results)
 * [Relationship - Associate From Query](https://github.com/akaskela/WorkflowElements/wiki/Relationship-Associate-From-Query)
 * [Relationship - Disassociate All](https://github.com/akaskela/WorkflowElements/wiki/Relationship-Disassociate-All)
+* [Webhook - Call Webhook](https://github.com/akaskela/WorkflowElements/wiki/Webhook-Call-Webhook)
+* [Webhook - Get Json Value](https://github.com/akaskela/WorkflowElements/wiki/Webhook-Get-Json-Value)
+* [Webhook - Serialize Current Entity](https://github.com/akaskela/WorkflowElements/wiki/Webhook-Serialize-Current-Entity)
 * [Workflow – Get Metadata](https://github.com/akaskela/WorkflowElements/wiki/Workflow-Get-Metadata)
 
 ## Only available for Dynamics 365 CE
