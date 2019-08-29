@@ -1,4 +1,4 @@
-This activity allows you to associate multiple records together on a Many to Many relationship. The record the workflow runs on is one side of the Many to Many relationship, and a query defines the records to associate with it. This supports <a href="https://kaskela.wordpress.com/how-to-limit-query-result-to-related-records/" target="_blank" rel="noopener">filtering to just related records</a>.
+This activity allows you to associate multiple records together on a Many to Many relationship. The record the workflow runs on is one side of the Many to Many relationship, and a query defines the records to associate with it. This supports filtering to just related records.
 <h2>Input Parameters</h2>
 <table>
 <tbody>
