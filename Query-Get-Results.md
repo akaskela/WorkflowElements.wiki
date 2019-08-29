@@ -6,7 +6,7 @@ Finally, if you're looking for a scalar query and you're concerned about the fir
 
  
 
-The query can either bring back all records that match a query, or you can limit it to records related to whatever the workflow is running on (check out <a href="https://kaskela.wordpress.com/how-to-limit-query-result-to-related-records/">'How to: Limit query result to related records'</a> for more details).
+The query can either bring back all records that match a query, or you can limit it to records related to whatever the workflow is running on (check out 'How to: Limit query result to related records' for more details).
 
 Usage Examples:
 <ul>
@@ -37,7 +37,7 @@ Usage Examples:
 <tr>
 <td width="30%">or enter FetchXML to Use</td>
 <td width="15%">Text</td>
-<td width="40%">A CRM query represented by FetchXML. If you copy and paste it from CRM, make sure to remove all the line breaks before you paste it in or CRM may cut off the text and the query won't be valie.</td>
+<td width="40%">A CRM query represented by FetchXML. If you copy and paste it from CRM, make sure to remove all the line breaks before you paste it in or CRM may cut off the text and the query won't be valid.</td>
 <td width="15%">{null}</td>
 </tr>
 <tr>
