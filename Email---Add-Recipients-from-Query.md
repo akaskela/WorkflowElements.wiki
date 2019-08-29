@@ -43,7 +43,7 @@ Examples:
 <tr>
 <td width="30%">or enter FetchXML to Use</td>
 <td width="15%">Text</td>
-<td width="40%">A CRM query represented by FetchXML. If you copy and paste it from CRM, make sure to remove all the line breaks before you paste it in or CRM may cut off the text and the query won't be valie.</td>
+<td width="40%">A CRM query represented by FetchXML. If you copy and paste it from CRM, make sure to remove all the line breaks before you paste it in or CRM may cut off the text and the query won't be valid.</td>
 <td width="15%">{null}</td>
 </tr>
 </tbody>
