@@ -11,6 +11,12 @@ The table generated from this activity includes the date and time the change was
 <td width="15%"><strong>Default</strong></td>
 </tr>
 <tr>
+<td width="30%">Max # of audit logs (up to 100)</td>
+<td width="15%">Whole Number</td>
+<td width="40%">The maximum number of audit events to include (most recent first).</td>
+<td width="15%">100</td>
+</tr>
+<tr>
 <td width="30%">Time Zone for Display</td>
 <td width="15%">Option Set</td>
 <td width="40%">The timezone that the datetime should be displayed in. Can be a dynamic or one of the 75 static values supported by CRM:
